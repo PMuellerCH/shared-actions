@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.5](https://github.com/PMuellerCH/shared-actions/compare/v1.1.4...v1.1.5) (2026-12-02)
+
+
+### Miscellaneous
+
+* **deps:** update bridgecrewio/checkov-action action to v12.3148.0 ([#25](https://github.com/PMuellerCH/shared-actions/issues/25)) ([8bc656d](https://github.com/PMuellerCH/shared-actions/commit/8bc656d080c72530e52b0a6c777ff4d04b528353))
+* **deps:** update bridgecrewio/checkov-action action to v12.3150.0 ([#27](https://github.com/PMuellerCH/shared-actions/issues/27)) ([054dae9](https://github.com/PMuellerCH/shared-actions/commit/054dae97c12e62be1bdcdeb8015578dfad518c0a))
+
 ## [1.1.4](https://github.com/PMuellerCH/shared-actions/compare/v1.1.3...v1.1.4) (2026-11-25)
 
 
